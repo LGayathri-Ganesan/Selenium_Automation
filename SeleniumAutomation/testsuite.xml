@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BizomWeb OS Sanity">
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+    <test name="OS Module Test">
+        <classes>
+            <class name="tests.OSTest"/>
+        </classes>
+    </test>
+</suite>
